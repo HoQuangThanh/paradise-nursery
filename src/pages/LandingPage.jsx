@@ -23,7 +23,7 @@ const LandingPage = () => {
       <Hero 
         companyName="Paradise Nursery"
         paragraph="Your online haven for finding the perfect houseplant. We cultivate health, happiness, and greenery in every home. Start growing your jungle today!"
-        getStartedLink="/products"
+        getStartedLink="/paradise-nursery/products"
       />
     </div>
   );

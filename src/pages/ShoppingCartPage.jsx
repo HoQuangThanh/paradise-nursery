@@ -14,7 +14,7 @@ const ShoppingCartPage = () => {
       <main className="container">
         <h1>Shopping Cart</h1>
         {cart.length === 0 ? (
-          <p>Your cart is empty. <Link to="/products">Start shopping!</Link></p>
+          <p>Your cart is empty. <Link to="/paradise-nursery/products">Start shopping!</Link></p>
         ) : (
           <div>
             <div className="cart-summary">
@@ -28,7 +28,7 @@ const ShoppingCartPage = () => {
               
               <div className="cart-actions">
                 <h2>Total Cost: ${totalCost}</h2>
-                <Link to="/products">
+                <Link to="/paradise-nursery/products">
                   <button className="btn btn-secondary">Continue Shopping</button>
                 </Link>
                 <button 

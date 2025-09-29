@@ -10,9 +10,9 @@ function App() {
     <Router>
       <CartProvider>
         <Routes>
-          <Route path="/" element={<LandingPage />} />
-          <Route path="/products" element={<ProductListingPage />} />
-          <Route path="/cart" element={<ShoppingCartPage />} />
+          <Route path="/paradise-nursery/" element={<LandingPage />} />
+          <Route path="/paradise-nursery/products" element={<ProductListingPage />} />
+          <Route path="/paradise-nursery/cart" element={<ShoppingCartPage />} />
         </Routes>
       </CartProvider>
     </Router>

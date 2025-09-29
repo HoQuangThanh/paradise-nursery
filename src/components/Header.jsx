@@ -10,14 +10,14 @@ const Header = () => {
   return (
     <header className="header">
       <nav>
-        <Link to="/" className="nav-link" style={{ fontSize: '1.4em', fontWeight: 'bold' }}>
+        <Link to="/paradise-nursery/" className="nav-link" style={{ fontSize: '1.4em', fontWeight: 'bold' }}>
           Paradise Nursery
         </Link>
-        <Link to="/products" className="nav-link">
+        <Link to="/paradise-nursery/products" className="nav-link">
           Shop
         </Link>
       </nav>
-      <Link to="/cart" className="cart-icon">
+      <Link to="/paradise-nursery/cart" className="cart-icon">
         {/* Use a proper icon here, e.g., <FaShoppingCart /> */}
         🛒 
         {/* Dynamic Cart Count */}
