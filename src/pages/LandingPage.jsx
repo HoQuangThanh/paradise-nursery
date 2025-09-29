@@ -7,7 +7,7 @@ const LandingPage = () => {
   // Define styles for the background and container
   const landingPageStyle = {
     // Set the background image (ensure 'landing-bg.jpg' is in public/images)
-    backgroundImage: 'url("/images/landing-bg.jpg")', 
+    backgroundImage: 'url("/paradise-nursery/images/landing-bg.jpg")', 
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     backgroundAttachment: 'fixed', // Optional: makes the background scroll with the viewport
